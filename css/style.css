@@ -1,0 +1,51 @@
+
+
+header{
+    text-align: center;
+    font-size: 30px;
+    
+}
+body{
+   font-size: 18px;
+}
+
+h1{
+      text-align: center;
+     color:#005677;
+     background-color: #C4C4C4;
+     background-size: 30px;
+    font-size: 35px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 18px;
+}
+.DP{
+    color: #005677;
+    background-color:#C4C4C4 ;
+    font-size:30px ;
+    padding: 15px;
+}
+.FA{
+    
+    background-color:#C4C4C4 ;
+    font-size:30px ;
+    color: #005677 ;
+    padding: 15px;
+}
+.EL{
+    background-color: #C4C4C4;
+    color: #005677;
+    font-size:30px;
+    padding: 15px;
+   }
+   .negrita{
+    font-weight: bold;
+   }
+   .margen{
+    margin-left: 100px;
+
+   }
+   .cursiva{
+    font-family:cursive;
+    border-color: black;
+    font-size: 20px;
+   }
